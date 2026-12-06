@@ -494,6 +494,7 @@ main > section:not(.hero)::before {
   margin: var(--space-sm) 0 2px;
 }
 .price-card__amount span { color: var(--primary); }
+.price-card__tax { color: var(--text-muted); font-size: 12px; margin-bottom: var(--space-xs, 4px); }
 .price-card__sub { color: var(--text-muted); font-size: 13.5px; margin-bottom: var(--space-lg); }
 .price-card__features {
   display: flex; flex-direction: column; gap: var(--space-sm);

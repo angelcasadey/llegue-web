@@ -59,6 +59,13 @@
       price.innerHTML = '$' + plan.price + ' <span>MXN/mes</span>';
       card.appendChild(price);
 
+      var tax = document.createElement('div');
+      tax.className = 'plan-tax';
+      tax.style.fontSize = '12px';
+      tax.style.color = 'var(--text-muted)';
+      tax.textContent = 'IVA incluido';
+      card.appendChild(tax);
+
       card.addEventListener('click', function () {
         selectedPlan = plan.id;
         clearCouponState();
