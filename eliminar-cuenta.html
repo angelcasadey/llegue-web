@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Eliminar mi cuenta — Llegué</title>
+  <meta name="description" content="Elimina tu cuenta de Llegué o programa la eliminación de tu empresa iniciando sesión con tu correo y contraseña.">
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    .legal-container {
+      max-width: 800px;
+      margin: 100px auto 60px;
+      padding: 0 5%;
+    }
+    .legal-header { margin-bottom: 48px; }
+    .legal-header h1 {
+      font-size: 36px;
+      font-weight: 800;
+      color: var(--text-primary);
+      margin-bottom: 8px;
+    }
+    .legal-date {
+      font-size: 14px;
+      color: var(--text-secondary);
+    }
+    .legal-section { margin-bottom: 40px; }
+    .legal-section h2 {
+      font-size: 20px;
+      font-weight: 700;
+      color: var(--text-primary);
+      margin-bottom: 12px;
+      padding-bottom: 8px;
+      border-bottom: 2px solid var(--primary);
+    }
+    .legal-section p {
+      font-size: 15px;
+      color: var(--text-secondary);
+      line-height: 1.8;
+      margin-bottom: 12px;
+    }
+    .back-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      color: var(--primary);
+      font-weight: 600;
+      font-size: 14px;
+      margin-bottom: 32px;
+    }
+    .highlight-box {
+      background: rgba(16,185,129,0.08);
+      border-left: 3px solid var(--primary);
+      padding: 16px 20px;
+      border-radius: 0 8px 8px 0;
+      margin-bottom: 32px;
+    }
+    .highlight-box p {
+      margin-bottom: 0;
+      color: var(--text-primary);
+      font-size: 15px;
+      line-height: 1.7;
+    }
+    @media (max-width: 600px) {
+      .legal-header h1 { font-size: 28px; }
+    }
+  </style>
+</head>
+<body>
+
+  <nav>
+    <a href="index.html" class="nav-logo">Llegué</a>
+  </nav>
+
+  <main class="legal-container account-deletion">
+    <a href="index.html" class="back-link">← Volver al inicio</a>
+
+    <div class="legal-header">
+      <h1>Eliminar mi cuenta</h1>
+      <p class="legal-date">Inicia sesión para ver las opciones disponibles para tu cuenta</p>
+    </div>
+
+    <div class="highlight-box">
+      <p>Eliminar tu cuenta o tu empresa es una decisión tuya y es tu responsabilidad. Una vez ejecutada, la información no se puede recuperar. Antes de continuar te pediremos confirmar y volver a escribir tu contraseña.</p>
+    </div>
+
+    <!-- Paso 1: inicio de sesión -->
+    <section class="legal-section" id="login-step" aria-labelledby="login-title">
+      <h2 id="login-title">1. Inicia sesión</h2>
+      <form id="login-form" class="request-form" novalidate>
+        <div class="form-field">
+          <label for="login-email">Correo</label>
+          <input type="email" id="login-email" name="email" autocomplete="username" required>
+        </div>
+        <div class="form-field">
+          <label for="login-password">Contraseña</label>
+          <input type="password" id="login-password" name="password" autocomplete="current-password" required>
+        </div>
+
+        <div id="login-message" class="form-message" role="alert" hidden></div>
+
+        <button type="submit" class="btn btn--primary btn--lg btn--block" id="login-btn">Iniciar sesión</button>
+      </form>
+    </section>
+
+    <!-- Paso 2: opciones según el tipo de cuenta -->
+    <section class="legal-section" id="options-step" aria-labelledby="options-title" hidden>
+      <h2 id="options-title" tabindex="-1">2. Elige qué quieres eliminar</h2>
+      <p id="account-summary"></p>
+
+      <div id="global-message" class="form-message" role="status" aria-live="polite" hidden></div>
+
+      <!-- Colaborador: sin botón de eliminación -->
+      <div id="employee-box" class="highlight-box" hidden>
+        <p>Tu cuenta la administra tu empresa. Para cualquier solicitud sobre tus datos escribe a privacidad@llegueok.com.</p>
+      </div>
+
+      <!-- Eliminación programada de la empresa -->
+      <div id="scheduled-box" class="deletion-scheduled" hidden>
+        <p id="scheduled-text"></p>
+        <div id="cancel-message" class="form-message" role="alert" hidden></div>
+        <button type="button" class="btn btn--outline btn--block" id="cancel-btn">Cancelar eliminación</button>
+      </div>
+
+      <!-- Eliminar mi cuenta (S1) -->
+      <form id="account-form" class="request-form deletion-card" hidden aria-labelledby="account-title">
+        <h3 id="account-title" class="deletion-card__title">Eliminar mi cuenta</h3>
+        <p id="account-explanation" class="deletion-card__text"></p>
+
+        <div class="deletion-check">
+          <input type="checkbox" id="account-confirm" name="confirm">
+          <label for="account-confirm">Entiendo que esta acción es mi responsabilidad y no se puede deshacer.</label>
+        </div>
+
+        <div class="form-field">
+          <label for="account-password">Escribe tu contraseña para confirmar</label>
+          <input type="password" id="account-password" name="password" autocomplete="current-password" required>
+        </div>
+
+        <div id="account-message" class="form-message" role="alert" hidden></div>
+
+        <button type="submit" class="btn btn--danger btn--lg btn--block" id="account-btn" disabled>Eliminar mi cuenta</button>
+      </form>
+
+      <!-- Eliminar empresa (S2) -->
+      <form id="company-form" class="request-form deletion-card" hidden aria-labelledby="company-title">
+        <h3 id="company-title" class="deletion-card__title">Eliminar empresa</h3>
+        <p class="deletion-card__text">Se eliminarán la empresa, sus oficinas, empleados y registros dentro de 30 días. Durante ese tiempo cualquier administrador puede cancelar la eliminación y puedes exportar tus reportes.</p>
+
+        <div class="deletion-check">
+          <input type="checkbox" id="company-confirm" name="confirm">
+          <label for="company-confirm">Entiendo que esta acción es mi responsabilidad y no se puede deshacer.</label>
+        </div>
+
+        <div class="form-field">
+          <label for="company-name">Escribe el nombre de la empresa para confirmar</label>
+          <input type="text" id="company-name" name="companyName" autocomplete="off" required>
+        </div>
+
+        <div class="form-field">
+          <label for="company-password">Escribe tu contraseña para confirmar</label>
+          <input type="password" id="company-password" name="password" autocomplete="current-password" required>
+        </div>
+
+        <div id="company-message" class="form-message" role="alert" hidden></div>
+
+        <button type="submit" class="btn btn--danger btn--lg btn--block" id="company-btn" disabled>Eliminar empresa</button>
+      </form>
+
+      <button type="button" class="btn btn--outline btn--block" id="logout-btn">Cerrar sesión</button>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-bottom" style="border-top: none;">
+      <span class="footer-copy">© 2026 Llegué. Todos los derechos reservados.</span>
+      <span class="footer-copy"><a href="privacidad.html" style="color: #94A3B8;">Aviso de Privacidad</a></span>
+      <span class="footer-copy"><a href="terminos.html" style="color: #94A3B8;">Términos y Condiciones</a></span>
+      <span class="footer-copy"><a href="eliminar-datos.html" style="color: #94A3B8;">¿Ya no tienes acceso a tu cuenta? Solicita la eliminación de tus datos</a></span>
+    </div>
+  </footer>
+
+  <script src="admin/session.js"></script>
+  <script src="js/eliminar-cuenta.js"></script>
+</body>
+</html>

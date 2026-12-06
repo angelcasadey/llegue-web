@@ -591,6 +591,37 @@ main > section:not(.hero)::before {
 .form-message--success { background: var(--primary-light); color: var(--primary); }
 .form-message--error { background: #FDE8E8; color: var(--error); }
 
+/* ---------- eliminar cuenta ---------- */
+.account-deletion [hidden] { display: none !important; }
+.account-deletion .form-message { margin-bottom: var(--space-lg); }
+.account-deletion .request-form .form-message { margin-bottom: 0; }
+.deletion-card {
+  border: 1.5px solid var(--border);
+  border-radius: var(--radius-lg);
+  padding: var(--space-lg);
+  margin-bottom: var(--space-xl);
+  background: var(--background);
+}
+.deletion-card__title { font-size: 18px; font-weight: 700; color: var(--text-primary); }
+.legal-section .deletion-card__text { margin-bottom: 0; }
+.deletion-check { display: flex; align-items: flex-start; gap: var(--space-sm); }
+.deletion-check input { width: 18px; height: 18px; margin-top: 3px; flex-shrink: 0; accent-color: var(--error); }
+.deletion-check label { font-size: 15px; color: var(--text-primary); line-height: 1.6; cursor: pointer; }
+.deletion-scheduled {
+  background: var(--secondary-light);
+  border-left: 3px solid var(--secondary);
+  padding: 16px 20px;
+  border-radius: 0 8px 8px 0;
+  margin-bottom: var(--space-xl);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-md);
+}
+.legal-section .deletion-scheduled p { margin-bottom: 0; color: var(--text-primary); font-weight: 600; }
+.btn--danger { background: var(--error); color: #fff; }
+.btn--danger:hover { transform: translateY(-1px); box-shadow: var(--shadow-soft); }
+.btn:disabled, .btn:disabled:hover { opacity: 0.5; cursor: not-allowed; transform: none; box-shadow: none; }
+
 /* =====================================================
    FOOTER
    ===================================================== */
