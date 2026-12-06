@@ -4,6 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Términos y Condiciones — Llegué</title>
+  <meta name="description" content="Términos y Condiciones de uso y contratación de Llegué, plataforma de registro de jornada laboral.">
   <link rel="stylesheet" href="css/styles.css">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
@@ -13,9 +14,7 @@
       margin: 100px auto 60px;
       padding: 0 5%;
     }
-    .legal-header {
-      margin-bottom: 48px;
-    }
+    .legal-header { margin-bottom: 48px; }
     .legal-header h1 {
       font-size: 36px;
       font-weight: 800;
@@ -26,9 +25,7 @@
       font-size: 14px;
       color: var(--text-secondary);
     }
-    .legal-section {
-      margin-bottom: 40px;
-    }
+    .legal-section { margin-bottom: 40px; }
     .legal-section h2 {
       font-size: 20px;
       font-weight: 700;
@@ -37,21 +34,36 @@
       padding-bottom: 8px;
       border-bottom: 2px solid var(--primary);
     }
+    .legal-section h3 {
+      font-size: 16px;
+      font-weight: 700;
+      color: var(--text-primary);
+      margin: 20px 0 8px;
+    }
     .legal-section p {
       font-size: 15px;
       color: var(--text-secondary);
       line-height: 1.8;
       margin-bottom: 12px;
     }
-    .legal-section ul {
+    .legal-section ul, .legal-section ol {
       padding-left: 20px;
       margin-bottom: 12px;
     }
-    .legal-section ul li {
+    .legal-section li {
       font-size: 15px;
       color: var(--text-secondary);
       line-height: 1.8;
       margin-bottom: 6px;
+    }
+    .legal-toc ol { columns: 2; column-gap: 32px; }
+    .legal-toc a { color: var(--primary); }
+    .placeholder {
+      background: #FEF3C7;
+      color: #92400E;
+      padding: 0 4px;
+      border-radius: 4px;
+      font-weight: 600;
     }
     .back-link {
       display: inline-flex;
@@ -61,6 +73,24 @@
       font-weight: 600;
       font-size: 14px;
       margin-bottom: 32px;
+    }
+    .highlight-box {
+      background: rgba(16,185,129,0.08);
+      border-left: 3px solid var(--primary);
+      padding: 16px 20px;
+      border-radius: 0 8px 8px 0;
+      margin-bottom: 32px;
+    }
+    .highlight-box p, .highlight-box li {
+      margin-bottom: 6px;
+      color: var(--text-primary);
+      font-size: 15px;
+      line-height: 1.7;
+    }
+    .highlight-box ul { padding-left: 20px; }
+    @media (max-width: 600px) {
+      .legal-toc ol { columns: 1; }
+      .legal-header h1 { font-size: 28px; }
     }
   </style>
 </head>
@@ -75,86 +105,214 @@
 
     <div class="legal-header">
       <h1>Términos y Condiciones</h1>
-      <p class="legal-date">Última actualización: julio de 2026</p>
+      <p class="legal-date">Última actualización: 5 de diciembre de 2026 · Versión 2.0</p>
     </div>
 
-    <div class="legal-section">
-      <h2>1. Aceptación de los términos</h2>
-      <p>Al descargar, instalar o utilizar la aplicación Llegué ("la App"), usted acepta quedar obligado por estos Términos y Condiciones. Si no está de acuerdo con alguno de estos términos, no utilice la App.</p>
-    </div>
-
-    <div class="legal-section">
-      <h2>2. Descripción del servicio</h2>
-      <p>Llegué es una aplicación móvil de control de asistencia por geolocalización que permite a individuos, empresas y organizadores de eventos registrar y gestionar la asistencia de personas mediante tecnología GPS.</p>
-      <p>El servicio incluye:</p>
+    <div class="highlight-box">
+      <p><strong>Lo esencial, en pocas líneas:</strong></p>
       <ul>
-        <li>Registro de entrada y salida mediante geolocalización</li>
-        <li>Panel de administración para empresas</li>
-        <li>Gestión de eventos con control de aforo</li>
-        <li>Generación de reportes de asistencia</li>
+        <li>Llegué es la herramienta con la que su empresa registra la jornada. La obligación legal de registrar y conservar la jornada es del empleador; Llegué no es una autoridad ni sustituye su criterio.</li>
+        <li>Las empresas tienen 15 días de prueba. Después, cada mes se paga por adelantado y nada se renueva ni se cobra de forma automática.</li>
+        <li>Los registros son de su empresa. Si deja de usar Llegué, tiene 90 días para recuperarlos.</li>
+        <li>Si le cobramos por error o dos veces, le devolvemos el dinero.</li>
       </ul>
     </div>
 
-    <div class="legal-section">
-      <h2>3. Registro y cuentas</h2>
-      <p>Para utilizar Llegué debe crear una cuenta proporcionando información veraz y actualizada. Usted es responsable de mantener la confidencialidad de su contraseña y de todas las actividades que ocurran bajo su cuenta.</p>
-      <p>Nos reservamos el derecho de suspender o cancelar cuentas que violen estos términos.</p>
+    <div class="legal-section legal-toc">
+      <h2>Contenido</h2>
+      <ol>
+        <li><a href="#partes">Partes y aceptación</a></li>
+        <li><a href="#definiciones">Definiciones</a></li>
+        <li><a href="#servicio">El servicio</a></li>
+        <li><a href="#cumplimiento">Cumplimiento laboral</a></li>
+        <li><a href="#cuentas">Cuentas y administradores</a></li>
+        <li><a href="#uso">Uso aceptable</a></li>
+        <li><a href="#planes">Prueba, planes y pagos</a></li>
+        <li><a href="#reembolsos">Reembolsos</a></li>
+        <li><a href="#particular">Plan Particular</a></li>
+        <li><a href="#datos">Datos del Cliente y encargo</a></li>
+        <li><a href="#disponibilidad">Disponibilidad y soporte</a></li>
+        <li><a href="#propiedad">Propiedad intelectual</a></li>
+        <li><a href="#confidencialidad">Confidencialidad</a></li>
+        <li><a href="#responsabilidad">Responsabilidad</a></li>
+        <li><a href="#terminacion">Suspensión y terminación</a></li>
+        <li><a href="#modificaciones">Modificaciones</a></li>
+        <li><a href="#ley">Ley aplicable y jurisdicción</a></li>
+      </ol>
     </div>
 
-    <div class="legal-section">
-      <h2>4. Uso aceptable</h2>
-      <p>Usted se compromete a utilizar la App únicamente para fines legales y de acuerdo con estos términos. Queda prohibido:</p>
+    <div class="legal-section" id="partes">
+      <h2>1. Partes y aceptación</h2>
+      <p>Estos Términos y Condiciones (los «Términos») regulan el uso de la plataforma Llegué, que comprende la aplicación móvil, el portal de administración y el sitio web llegueok.com (la «Plataforma»), titularidad de <span class="placeholder">[NOMBRE O RAZÓN SOCIAL]</span>, con RFC <span class="placeholder">[RFC]</span> y domicilio en <span class="placeholder">[DOMICILIO COMPLETO]</span> («Llegué»).</p>
+      <p>Al crear una cuenta, contratar un plan o usar la Plataforma, usted acepta estos Términos y el <a href="privacidad.html" style="color: var(--primary);">Aviso de Privacidad</a>, que forma parte de ellos. Quien acepta en nombre de una empresa declara contar con facultades para obligarla. Si no está de acuerdo, no utilice la Plataforma.</p>
+      <p>Las partes reconocen la validez del consentimiento expresado por medios electrónicos, conforme al Código de Comercio y al Código Civil Federal.</p>
+    </div>
+
+    <div class="legal-section" id="definiciones">
+      <h2>2. Definiciones</h2>
       <ul>
-        <li>Falsificar registros de asistencia o ubicación</li>
-        <li>Usar la App para vigilancia no autorizada</li>
-        <li>Intentar acceder a cuentas de otros usuarios</li>
-        <li>Usar la App de manera que pueda dañar, sobrecargar o deteriorar el servicio</li>
-        <li>Reproducir, duplicar o vender cualquier parte de la App sin autorización</li>
+        <li><strong>Cliente:</strong> la persona física o moral que registra una empresa en la Plataforma y, en su caso, contrata un plan.</li>
+        <li><strong>Administrador:</strong> la persona que el Cliente designa para gestionar su cuenta, incluidos los co-administradores.</li>
+        <li><strong>Colaborador:</strong> la persona trabajadora que el Cliente da de alta para registrar su jornada.</li>
+        <li><strong>Usuario Particular:</strong> la persona que usa el plan Particular para registrar su propia asistencia.</li>
+        <li><strong>Datos del Cliente:</strong> la información que el Cliente, sus Administradores y Colaboradores capturan o generan en la Plataforma, incluidos los registros de jornada e incidencias.</li>
       </ul>
     </div>
 
-    <div class="legal-section">
-      <h2>5. Planes y pagos</h2>
-      <p>Llegué ofrece planes gratuitos con publicidad y planes de pago sin publicidad. Los precios están expresados en pesos mexicanos (MXN) e incluyen IVA cuando aplica.</p>
-      <p>Los pagos se procesan a través de MercadoPago. Al suscribirse a un plan de pago, autoriza el cargo mensual correspondiente hasta que cancele su suscripción.</p>
-      <p>No se realizan reembolsos por períodos parciales de uso.</p>
+    <div class="legal-section" id="servicio">
+      <h2>3. El servicio</h2>
+      <p>Llegué permite al Cliente:</p>
+      <ul>
+        <li>Registrar la entrada y la salida de sus Colaboradores, validando la ubicación dentro del radio de la oficina cuando la modalidad es presencial, y sin ubicación cuando es teletrabajo.</li>
+        <li>Recibir registros manuales con motivo cuando el GPS falla, para aprobarlos o rechazarlos.</li>
+        <li>Enviar la verificación aleatoria «¿Estás ahí?» durante la jornada.</li>
+        <li>Configurar horarios por oficina y por Colaborador, incluidos turnos nocturnos, y cerrar automáticamente las jornadas sin salida registrada.</li>
+        <li>Registrar incidencias y generar reportes de asistencia en PDF y Excel.</li>
+      </ul>
+      <p>Llegué puede mejorar, agregar o retirar funciones. Si retira una función esencial del plan contratado, se lo avisará con al menos 30 días naturales de anticipación y podrá terminar el servicio con el reembolso proporcional del periodo pagado no utilizado.</p>
+    </div>
+
+    <div class="legal-section" id="cumplimiento">
+      <h2>4. Cumplimiento laboral</h2>
+      <p>Llegué es un medio para registrar la jornada; no es una autoridad laboral ni presta asesoría jurídica. En particular:</p>
+      <ul>
+        <li>Llegué no está certificado, avalado ni autorizado por la Secretaría del Trabajo y Previsión Social.</li>
+        <li>El cumplimiento de las obligaciones del patrón, entre ellas la de registrar electrónicamente la jornada (artículo 132, fracción XXXIV, de la Ley Federal del Trabajo, vigente a partir del 1 de enero de 2027) y la de conservar los controles de asistencia (artículo 804), corresponde exclusivamente al Cliente.</li>
+        <li>Los cálculos de horas trabajadas, retardos, horas extra y cierres automáticos se basan en la configuración que hace el Cliente. El Cliente debe revisarlos antes de usarlos para pagar salarios, aplicar descuentos o tomar cualquier decisión laboral.</li>
+        <li>Llegué no calcula nómina ni impone sanciones. Las decisiones sobre las personas trabajadoras son del Cliente.</li>
+        <li>El Cliente debe informar a sus Colaboradores, mediante su propio aviso de privacidad, que su jornada se registra con Llegué y cómo se usa su ubicación.</li>
+      </ul>
+    </div>
+
+    <div class="legal-section" id="cuentas">
+      <h2>5. Cuentas y administradores</h2>
+      <p>La información de registro debe ser veraz y estar actualizada. Cada persona usa su propia cuenta y es responsable de la confidencialidad de su contraseña. El Cliente responde por las acciones que realicen sus Administradores y por las altas, bajas y configuraciones que hagan.</p>
+      <p>Las cuentas de Administrador y del plan Particular son para mayores de 18 años. Si el Cliente da de alta a una persona trabajadora de entre 15 y 17 años, debe contar con las autorizaciones que exige la ley.</p>
+      <p>Si detecta un uso no autorizado de su cuenta, avísenos de inmediato a <strong>soporte@llegueok.com</strong>.</p>
+    </div>
+
+    <div class="legal-section" id="uso">
+      <h2>6. Uso aceptable</h2>
+      <p>Queda prohibido:</p>
+      <ul>
+        <li>Falsear registros o ubicaciones, incluido el uso de aplicaciones que simulan el GPS, o registrar la jornada de otra persona.</li>
+        <li>Usar la Plataforma para vigilar a personas fuera de su jornada o a personas en teletrabajo de forma desproporcionada, en contra del artículo 330-I de la Ley Federal del Trabajo.</li>
+        <li>Dar de alta a personas sin informarles, o capturar en los campos de texto datos sensibles innecesarios, como diagnósticos médicos.</li>
+        <li>Acceder o intentar acceder a cuentas o datos de otros Clientes, o vulnerar la seguridad de la Plataforma.</li>
+        <li>Copiar, descompilar, revender o explotar la Plataforma sin autorización, o sobrecargarla con medios automatizados.</li>
+        <li>Usar la Plataforma para cualquier fin ilícito.</li>
+      </ul>
+    </div>
+
+    <div class="legal-section" id="planes">
+      <h2>7. Prueba, planes y pagos</h2>
+      <ul>
+        <li><strong>Prueba:</strong> cada empresa nueva tiene 15 días naturales de prueba gratuita, sin tarjeta.</li>
+        <li><strong>Planes:</strong> los planes, sus límites de Colaboradores y oficinas, y sus precios son los publicados en la Plataforma al momento de pagar. Los precios están en pesos mexicanos e incluyen IVA.</li>
+        <li><strong>Pago:</strong> cada pago cubre un mes de servicio por adelantado y se realiza a través de Mercado Pago. No hay cargos automáticos ni renovación automática: para continuar, el Cliente paga el siguiente mes.</li>
+        <li><strong>Vencimiento:</strong> si el periodo pagado o la prueba termina sin un nuevo pago, se bloquean las funciones de la cuenta hasta que se pague. Los datos no se borran por falta de pago durante los 90 días previstos en la sección 15.</li>
+        <li><strong>Cambios de precio:</strong> se avisarán con al menos 30 días naturales de anticipación y nunca afectan un periodo ya pagado.</li>
+        <li><strong>Comprobantes:</strong> el Cliente puede solicitar su CFDI a <strong>soporte@llegueok.com</strong> dentro del mes en que pagó, con sus datos fiscales.</li>
+        <li><strong>Cupones:</strong> los cupones de descuento son personales, se aplican según sus condiciones, no son acumulables salvo que se indique y no son canjeables por dinero.</li>
+      </ul>
+    </div>
+
+    <div class="legal-section" id="reembolsos">
+      <h2>8. Reembolsos</h2>
+      <p>Como regla general, no se reembolsan periodos parciales, porque no hay renovación automática y el Cliente decide cada mes si continúa. Sin embargo, Llegué reembolsará el 100% del monto en estos casos:</p>
+      <ul>
+        <li>Un cargo duplicado.</li>
+        <li>Un cobro por un error atribuible a Llegué.</li>
+        <li>El retiro de una función esencial, en los términos de la sección 3 (reembolso proporcional).</li>
+        <li>Una interrupción total del servicio, atribuible a Llegué, de más de 72 horas continuas, si el Cliente decide terminar el servicio (reembolso proporcional del periodo no utilizado).</li>
+      </ul>
+      <p>La solicitud se presenta a <strong>soporte@llegueok.com</strong> dentro de los 30 días naturales siguientes al cargo, y se responde en un máximo de 10 días hábiles. El reembolso se hace por el mismo medio de pago, en los plazos de Mercado Pago. Esta sección no limita los derechos que la Ley Federal de Protección al Consumidor le reconozca, en su caso, ante la Procuraduría Federal del Consumidor (PROFECO).</p>
+    </div>
+
+    <div class="legal-section" id="particular">
+      <h2>9. Plan Particular</h2>
+      <p>El plan Particular es gratuito, permite a una persona registrar su propia asistencia y muestra publicidad. No incluye exportación de reportes. Llegué puede cambiar sus funciones con aviso previo.</p>
+    </div>
+
+    <div class="legal-section" id="datos">
+      <h2>10. Datos del Cliente y encargo del tratamiento</h2>
+      <p>Los Datos del Cliente le pertenecen al Cliente. Respecto de los datos personales de los Colaboradores, el Cliente es el responsable y Llegué actúa como encargado, por lo que las partes acuerdan lo siguiente:</p>
+      <ol>
+        <li><strong>Instrucciones:</strong> Llegué trata los datos únicamente para prestar el servicio y conforme a la configuración e instrucciones del Cliente. No los usa para fines propios, no los vende y no los comunica a terceros, salvo a los proveedores señalados en el Aviso de Privacidad o por mandato de autoridad.</li>
+        <li><strong>Subencargados:</strong> los proveedores que Llegué usa están listados en el Aviso de Privacidad. Llegué informará de cualquier proveedor nuevo con al menos 15 días naturales de anticipación; si el Cliente tiene una objeción razonable, podrá terminar el servicio sin penalización.</li>
+        <li><strong>Confidencialidad y seguridad:</strong> Llegué aplica las medidas de seguridad descritas en el Aviso de Privacidad y exige confidencialidad a las personas y proveedores que acceden a los datos.</li>
+        <li><strong>Vulneraciones:</strong> Llegué notificará al Cliente cualquier vulneración de seguridad que afecte sus datos en un máximo de 72 horas desde que la confirme, con la información disponible para que el Cliente cumpla sus obligaciones.</li>
+        <li><strong>Derechos ARCO:</strong> si un Colaborador presenta una solicitud a Llegué, Llegué la turnará al Cliente en un máximo de 5 días hábiles y le dará la asistencia razonable para atenderla.</li>
+        <li><strong>Integridad de los registros:</strong> Llegué no altera ni elimina registros de jornada por decisión propia ni a petición de terceros. Las correcciones las realizan los Administradores del Cliente.</li>
+        <li><strong>Devolución y supresión:</strong> al terminar el servicio, el Cliente tiene 90 días naturales para descargar sus reportes o pedir que se los entreguemos. Después, Llegué suprimirá los datos conforme al Aviso de Privacidad, salvo obligación legal de conservarlos.</li>
+        <li><strong>Obligaciones del Cliente:</strong> el Cliente garantiza que cuenta con fundamento legal para tratar los datos de sus Colaboradores, que les dio a conocer su aviso de privacidad y que obtuvo los consentimientos que, en su caso, exige la Ley.</li>
+      </ol>
+      <p>Llegué podrá usar información agregada y disociada, que no identifique a ninguna persona ni empresa, para mantener y mejorar la Plataforma.</p>
+    </div>
+
+    <div class="legal-section" id="disponibilidad">
+      <h2>11. Disponibilidad y soporte</h2>
+      <p>Llegué hará esfuerzos comercialmente razonables para que la Plataforma esté disponible de forma continua. Los mantenimientos programados se avisarán con anticipación y, en lo posible, fuera de horarios laborales. La Plataforma depende de la conexión a internet, del GPS y del sistema operativo del teléfono, que están fuera del control de Llegué; ante una falla, el registro manual con aprobación queda disponible como respaldo.</p>
+      <p>El soporte se atiende en <strong>soporte@llegueok.com</strong> en días hábiles, con una primera respuesta en un máximo de 2 días hábiles.</p>
+    </div>
+
+    <div class="legal-section" id="propiedad">
+      <h2>12. Propiedad intelectual</h2>
+      <p>La Plataforma, su código, diseño, marcas y contenidos son propiedad de Llegué o de sus licenciantes. Llegué otorga al Cliente y a sus usuarios una licencia limitada, no exclusiva e intransferible para usar la Plataforma mientras el servicio esté vigente. Si el Cliente comparte sugerencias de mejora, Llegué podrá usarlas libremente y sin compensación.</p>
+    </div>
+
+    <div class="legal-section" id="confidencialidad">
+      <h2>13. Confidencialidad</h2>
+      <p>Cada parte mantendrá en reserva la información no pública que reciba de la otra y solo la usará para cumplir estos Términos. Esta obligación continúa durante 2 años después de terminado el servicio y, respecto de los datos personales, por tiempo indefinido.</p>
+    </div>
+
+    <div class="legal-section" id="responsabilidad">
+      <h2>14. Responsabilidad</h2>
+      <ul>
+        <li>Llegué no responde por multas, condenas o reclamaciones laborales contra el Cliente derivadas de su configuración, de sus decisiones sobre las personas trabajadoras o del incumplimiento de sus propias obligaciones legales.</li>
+        <li>Llegué no responde por fallas causadas por el teléfono, la red, el GPS, terceros proveedores, caso fortuito o fuerza mayor, ni por el uso de la Plataforma contrario a estos Términos.</li>
+        <li>Ninguna de las partes responde por lucro cesante ni por daños indirectos.</li>
+        <li>La responsabilidad total de Llegué frente al Cliente no excederá de lo que el Cliente haya pagado en los 6 meses anteriores al hecho que la origine.</li>
+        <li>Estas limitaciones no aplican en caso de dolo, mala fe o negligencia grave, ni limitan los derechos que la ley reconoce a los consumidores.</li>
+      </ul>
+      <p>El Cliente sacará en paz y a salvo a Llegué de las reclamaciones de terceros, incluidas las de sus Colaboradores o de autoridades, que se deriven del uso de la Plataforma contrario a estos Términos o a la ley.</p>
+    </div>
+
+    <div class="legal-section" id="terminacion">
+      <h2>15. Suspensión y terminación</h2>
+      <ul>
+        <li>El Cliente puede dejar de usar Llegué en cualquier momento, simplemente no renovando su pago, o pedir la terminación anticipada a <strong>soporte@llegueok.com</strong>.</li>
+        <li>Llegué puede suspender una cuenta por incumplimiento de estos Términos, previo aviso y con 10 días naturales para corregirlo. Puede suspenderla de inmediato si el incumplimiento pone en riesgo la seguridad de la Plataforma o los derechos de terceros, o si lo ordena una autoridad.</li>
+        <li>Al terminar el servicio por cualquier causa, el Cliente cuenta con 90 días naturales para recuperar sus datos, conforme a la sección 10.</li>
+      </ul>
+    </div>
+
+    <div class="legal-section" id="modificaciones">
+      <h2>16. Modificaciones</h2>
+      <p>Llegué puede modificar estos Términos. Publicará la nueva versión en esta página y, si el cambio es relevante, la avisará dentro de la aplicación o por correo con al menos 15 días naturales de anticipación. Si el Cliente no está de acuerdo, puede terminar el servicio antes de su entrada en vigor. Ningún cambio afecta un periodo ya pagado.</p>
+    </div>
+
+    <div class="legal-section" id="ley">
+      <h2>17. Ley aplicable y jurisdicción</h2>
+      <p>Estos Términos se rigen por las leyes federales de los Estados Unidos Mexicanos. Para su interpretación y cumplimiento, las partes se someten a los tribunales competentes de la Ciudad de México y renuncian a cualquier otro fuero que pudiera corresponderles por su domicilio presente o futuro, sin perjuicio de que los consumidores acudan a la Procuraduría Federal del Consumidor.</p>
+      <p>Si alguna disposición se declara inválida, las demás conservarán su validez.</p>
     </div>
 
     <div class="legal-section">
-      <h2>6. Cancelación</h2>
-      <p>Puede cancelar su suscripción en cualquier momento desde su perfil en la App o contactando a soporte. La cancelación es efectiva al final del período de facturación vigente.</p>
-    </div>
-
-    <div class="legal-section">
-      <h2>7. Propiedad intelectual</h2>
-      <p>Llegué y todos sus contenidos, características y funcionalidades son propiedad de sus desarrolladores y están protegidos por las leyes de propiedad intelectual aplicables en México.</p>
-    </div>
-
-    <div class="legal-section">
-      <h2>8. Limitación de responsabilidad</h2>
-      <p>Llegué se proporciona "tal cual". No garantizamos que el servicio sea ininterrumpido, libre de errores o completamente seguro. En ningún caso seremos responsables por daños indirectos, incidentales o consecuentes derivados del uso de la App.</p>
-    </div>
-
-    <div class="legal-section">
-      <h2>9. Modificaciones</h2>
-      <p>Nos reservamos el derecho de modificar estos términos en cualquier momento. Le notificaremos cambios significativos a través de la App o por correo electrónico. El uso continuado de la App después de dichos cambios constituye su aceptación.</p>
-    </div>
-
-    <div class="legal-section">
-      <h2>10. Ley aplicable</h2>
-      <p>Estos términos se rigen por las leyes de los Estados Unidos Mexicanos. Cualquier disputa será resuelta en los tribunales competentes de México.</p>
-    </div>
-
-    <div class="legal-section">
-      <h2>11. Contacto</h2>
-      <p>Para dudas sobre estos términos, contáctanos en: <strong>contacto@llegueok.com</strong></p>
+      <h2>Contacto</h2>
+      <ul>
+        <li>Asuntos generales y de estos Términos: <strong>contacto@llegueok.com</strong></li>
+        <li>Soporte, pagos y reembolsos: <strong>soporte@llegueok.com</strong></li>
+        <li>Datos personales: <strong>privacidad@llegueok.com</strong></li>
+      </ul>
     </div>
   </div>
 
   <footer>
     <div class="footer-bottom" style="border-top: none;">
       <span class="footer-copy">© 2026 Llegué. Todos los derechos reservados.</span>
-      <span class="footer-copy"><a href="privacidad.html" style="color: #94A3B8;">Política de Privacidad</a></span>
+      <span class="footer-copy"><a href="privacidad.html" style="color: #94A3B8;">Aviso de Privacidad</a></span>
+      <span class="footer-copy"><a href="eliminar-datos.html" style="color: #94A3B8;">¿Quieres que eliminemos tus datos? Solicítalo aquí</a></span>
     </div>
   </footer>
 

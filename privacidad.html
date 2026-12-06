@@ -3,7 +3,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Política de Privacidad — Llegué</title>
+  <title>Aviso de Privacidad Integral — Llegué</title>
+  <meta name="description" content="Aviso de Privacidad Integral de Llegué conforme a la Ley Federal de Protección de Datos Personales en Posesión de los Particulares.">
   <link rel="stylesheet" href="css/styles.css">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
@@ -33,21 +34,56 @@
       padding-bottom: 8px;
       border-bottom: 2px solid var(--primary);
     }
+    .legal-section h3 {
+      font-size: 16px;
+      font-weight: 700;
+      color: var(--text-primary);
+      margin: 20px 0 8px;
+    }
     .legal-section p {
       font-size: 15px;
       color: var(--text-secondary);
       line-height: 1.8;
       margin-bottom: 12px;
     }
-    .legal-section ul {
+    .legal-section ul, .legal-section ol {
       padding-left: 20px;
       margin-bottom: 12px;
     }
-    .legal-section ul li {
+    .legal-section li {
       font-size: 15px;
       color: var(--text-secondary);
       line-height: 1.8;
       margin-bottom: 6px;
+    }
+    .legal-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-bottom: 16px;
+      font-size: 14px;
+    }
+    .legal-table th, .legal-table td {
+      border: 1px solid rgba(148,163,184,0.35);
+      padding: 10px 12px;
+      text-align: left;
+      vertical-align: top;
+      color: var(--text-secondary);
+      line-height: 1.6;
+    }
+    .legal-table th {
+      color: var(--text-primary);
+      font-weight: 700;
+      background: rgba(16,185,129,0.08);
+    }
+    .table-scroll { overflow-x: auto; }
+    .legal-toc ol { columns: 2; column-gap: 32px; }
+    .legal-toc a { color: var(--primary); }
+    .placeholder {
+      background: #FEF3C7;
+      color: #92400E;
+      padding: 0 4px;
+      border-radius: 4px;
+      font-weight: 600;
     }
     .back-link {
       display: inline-flex;
@@ -63,11 +99,18 @@
       border-left: 3px solid var(--primary);
       padding: 16px 20px;
       border-radius: 0 8px 8px 0;
-      margin-bottom: 16px;
+      margin-bottom: 32px;
     }
-    .highlight-box p {
-      margin-bottom: 0;
+    .highlight-box p, .highlight-box li {
+      margin-bottom: 6px;
       color: var(--text-primary);
+      font-size: 15px;
+      line-height: 1.7;
+    }
+    .highlight-box ul { padding-left: 20px; }
+    @media (max-width: 600px) {
+      .legal-toc ol { columns: 1; }
+      .legal-header h1 { font-size: 28px; }
     }
   </style>
 </head>
@@ -81,106 +124,244 @@
     <a href="index.html" class="back-link">← Volver al inicio</a>
 
     <div class="legal-header">
-      <h1>Política de Privacidad</h1>
-      <p class="legal-date">Última actualización: julio de 2026</p>
+      <h1>Aviso de Privacidad Integral</h1>
+      <p class="legal-date">Última actualización: 5 de diciembre de 2026 · Versión 2.0</p>
     </div>
 
     <div class="highlight-box">
-      <p>En Llegué nos tomamos muy en serio tu privacidad. Esta política explica qué datos recopilamos, cómo los usamos y qué derechos tienes sobre ellos, conforme a la Ley Federal de Protección de Datos Personales en Posesión de los Particulares (LFPDPPP).</p>
-    </div>
-
-    <div class="legal-section">
-      <h2>1. Responsable del tratamiento</h2>
-      <p>Llegué es responsable del tratamiento de tus datos personales. Para cualquier consulta relacionada con tu privacidad, contáctanos en: <strong>privacidad@llegueok.com</strong></p>
-    </div>
-
-    <div class="legal-section">
-      <h2>2. Datos que recopilamos</h2>
-      <p>Recopilamos los siguientes datos personales:</p>
+      <p><strong>Lo esencial, en pocas líneas:</strong></p>
       <ul>
-        <li><strong>Datos de registro:</strong> nombre, correo electrónico y contraseña cifrada</li>
-        <li><strong>Datos de ubicación:</strong> coordenadas GPS al momento del check-in y check-out</li>
-        <li><strong>Datos de uso:</strong> fecha y hora de registros de asistencia</li>
-        <li><strong>Foto de perfil:</strong> imagen opcional que el usuario sube voluntariamente</li>
-        <li><strong>Datos de empresa:</strong> nombre de la empresa y oficinas registradas (para cuentas empresariales)</li>
+        <li>Solo usamos la ubicación de su teléfono en el momento en que registra su entrada o salida, o cuando responde a la verificación «¿Estás ahí?». No lo rastreamos durante su jornada.</li>
+        <li>Si trabaja en modalidad de teletrabajo, Llegué no solicita ni guarda su ubicación.</li>
+        <li>Su huella o su rostro nunca salen de su teléfono. Llegué no recibe ni guarda datos biométricos.</li>
+        <li>No vendemos sus datos ni los compartimos con terceros para fines publicitarios.</li>
+        <li>Si usa Llegué porque su empleador lo contrató, su empleador decide sobre sus registros de asistencia y nosotros los tratamos por cuenta de él.</li>
       </ul>
     </div>
 
-    <div class="legal-section">
-      <h2>3. Finalidad del tratamiento</h2>
-      <p>Usamos tus datos únicamente para:</p>
+    <div class="legal-section legal-toc">
+      <h2>Contenido</h2>
+      <ol>
+        <li><a href="#responsable">Identidad y domicilio del responsable</a></li>
+        <li><a href="#roles">Cuándo somos responsables y cuándo encargados</a></li>
+        <li><a href="#datos">Datos personales que tratamos</a></li>
+        <li><a href="#ubicacion">Ubicación y biometría</a></li>
+        <li><a href="#finalidades">Finalidades del tratamiento</a></li>
+        <li><a href="#publicidad">Publicidad en el plan Particular</a></li>
+        <li><a href="#remisiones">Proveedores y transferencias</a></li>
+        <li><a href="#conservacion">Conservación de los datos</a></li>
+        <li><a href="#seguridad">Seguridad y vulneraciones</a></li>
+        <li><a href="#arco">Derechos ARCO</a></li>
+        <li><a href="#revocacion">Revocación y limitación del uso</a></li>
+        <li><a href="#cookies">Cookies y tecnologías similares</a></li>
+        <li><a href="#menores">Menores de edad</a></li>
+        <li><a href="#autoridad">Autoridad competente</a></li>
+        <li><a href="#cambios">Cambios a este aviso</a></li>
+      </ol>
+    </div>
+
+    <div class="legal-section" id="responsable">
+      <h2>1. Identidad y domicilio del responsable</h2>
+      <p><span class="placeholder">[NOMBRE O RAZÓN SOCIAL]</span> (en adelante, «Llegué», «nosotros»), con Registro Federal de Contribuyentes <span class="placeholder">[RFC]</span> y domicilio en <span class="placeholder">[DOMICILIO COMPLETO]</span>, es el titular de la plataforma Llegué, compuesta por la aplicación móvil, el portal de administración y el sitio web llegueok.com (en conjunto, la «Plataforma»).</p>
+      <p>Emitimos este aviso conforme a la Ley Federal de Protección de Datos Personales en Posesión de los Particulares publicada en el Diario Oficial de la Federación el 20 de marzo de 2025 (la «Ley») y demás disposiciones aplicables.</p>
+      <p>Departamento de datos personales: <strong>privacidad@llegueok.com</strong></p>
+    </div>
+
+    <div class="legal-section" id="roles">
+      <h2>2. Cuándo somos responsables y cuándo encargados</h2>
+      <p>Llegué es una herramienta que las empresas contratan para registrar la jornada de su personal. Por eso tratamos los datos en dos calidades distintas:</p>
+      <div class="table-scroll">
+        <table class="legal-table">
+          <thead>
+            <tr><th>Persona</th><th>Calidad de Llegué</th><th>Quién decide sobre sus datos</th></tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Administradores y co-administradores de una empresa cliente, usuarios del plan Particular, promotores, y personas que nos escriben o solicitan la eliminación de sus datos</td>
+              <td><strong>Responsable</strong></td>
+              <td>Llegué, conforme a este aviso.</td>
+            </tr>
+            <tr>
+              <td>Colaboradores (personas trabajadoras) dados de alta por una empresa cliente</td>
+              <td><strong>Encargado</strong></td>
+              <td>La empresa empleadora, que es la responsable. Llegué trata esos datos solo por cuenta de ella y conforme a sus instrucciones.</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p><strong>Si usted es colaborador:</strong> su empleador debe darle a conocer su propio aviso de privacidad, en el que explique para qué registra su asistencia. Este documento le informa, de forma complementaria, cómo funciona la Plataforma y cómo tratamos sus datos por cuenta de su empleador.</p>
+    </div>
+
+    <div class="legal-section" id="datos">
+      <h2>3. Datos personales que tratamos</h2>
+
+      <h3>3.1 Administradores y empresas cliente</h3>
       <ul>
-        <li>Registrar y verificar tu asistencia mediante geolocalización</li>
-        <li>Generar reportes de asistencia para el usuario o su empresa</li>
-        <li>Autenticar tu identidad al iniciar sesión</li>
-        <li>Procesar pagos de suscripciones (a través de MercadoPago)</li>
-        <li>Enviarte notificaciones relacionadas con tu asistencia</li>
-        <li>Mejorar el funcionamiento de la App</li>
+        <li>Identificación y contacto: nombre, correo electrónico y foto de perfil opcional.</li>
+        <li>Datos de la cuenta: contraseña (guardada solo en forma cifrada e irreversible), rol y empresa a la que pertenece.</li>
+        <li>Datos de la empresa: nombre, oficinas, dirección y coordenadas de cada oficina, radio permitido y horarios.</li>
+        <li>Datos de pago: plan contratado, montos, fechas y folios de operación. No recibimos ni guardamos números de tarjeta: el pago se realiza directamente en Mercado Pago.</li>
+        <li>Cupón de descuento utilizado, en su caso.</li>
       </ul>
-      <p>No usamos tus datos para publicidad de terceros ni los vendemos a nadie.</p>
-    </div>
 
-    <div class="legal-section">
-      <h2>4. Uso de la ubicación GPS</h2>
-      <p>La App solicita acceso a tu ubicación únicamente al momento de registrar entrada o salida. Las coordenadas GPS se almacenan junto con el registro de asistencia para verificar que el usuario se encontraba en el lugar correcto.</p>
-      <p>No rastreamos tu ubicación de forma continua ni en segundo plano sin tu conocimiento.</p>
-      <p>Si el GPS no está disponible o falla, la App permite un registro manual con motivo justificado. Este registro queda sujeto a revisión y aprobación por parte del administrador de tu empresa antes de considerarse válido.</p>
-    </div>
-
-    <div class="legal-section">
-      <h2>5. Compartición de datos</h2>
-      <p>Tus datos pueden ser compartidos con:</p>
+      <h3>3.2 Colaboradores (por cuenta de su empleador)</h3>
       <ul>
-        <li><strong>Tu empleador o administrador:</strong> si usas Llegué en modalidad empresarial, tu administrador puede ver tus registros de asistencia</li>
-        <li><strong>MercadoPago:</strong> para procesar pagos de suscripciones</li>
-        <li><strong>Cloudinary:</strong> para almacenar fotos de perfil de forma segura</li>
-        <li><strong>Railway:</strong> proveedor de infraestructura donde se aloja el servidor</li>
+        <li>Identificación y contacto: nombre, correo electrónico y foto de perfil opcional.</li>
+        <li>Datos laborales: oficina asignada, horario, modalidad presencial o de teletrabajo, y estado activo o inactivo.</li>
+        <li>Registros de jornada: fecha y hora de entrada y salida, método de registro (automático o manual), motivo escrito en un registro manual, y si el registro se confirmó con la biometría del teléfono (solo un sí o no; ver sección 4).</li>
+        <li>Ubicación al registrar entrada y salida (salvo teletrabajo), y el resultado de la verificación «¿Estás ahí?».</li>
+        <li>Incidencias que registra el empleador: faltas justificadas o injustificadas, permisos y licencias de maternidad o paternidad, con un motivo opcional en texto libre.</li>
+        <li>Identificador del dispositivo para notificaciones.</li>
       </ul>
-      <p>No compartimos tus datos con terceros para fines publicitarios.</p>
+
+      <h3>3.3 Usuarios del plan Particular</h3>
+      <p>Nombre, correo electrónico, foto de perfil opcional, contraseña cifrada, sus propios registros de entrada y salida con su ubicación, e identificador del dispositivo para notificaciones. El plan Particular muestra publicidad (ver sección 6).</p>
+
+      <h3>3.4 Promotores, contactos y solicitudes de eliminación</h3>
+      <p>Nombre, correo electrónico y teléfono; en el caso de promotores, además, los cupones asignados y las comisiones generadas; en el de solicitudes de eliminación, la empresa y el motivo que la persona nos indique.</p>
+
+      <h3>3.5 Datos personales sensibles</h3>
+      <p>Llegué no solicita datos personales sensibles. Sin embargo, el registro de una licencia de maternidad o del motivo de una falta puede revelar información relacionada con la salud. Esa información la captura el empleador, como responsable, quien debe contar con el consentimiento expreso que exige la Ley. Recomendamos no escribir diagnósticos ni detalles médicos en los campos de texto libre.</p>
     </div>
 
-    <div class="legal-section">
-      <h2>6. Conservación de datos</h2>
-      <p>Conservamos tus datos mientras tu cuenta esté activa. Si solicitas la eliminación de tu cuenta, eliminaremos tus datos personales en un plazo máximo de 30 días hábiles, salvo que la ley exija su conservación por un período mayor.</p>
-    </div>
-
-    <div class="legal-section">
-      <h2>7. Seguridad</h2>
-      <p>Implementamos medidas técnicas y organizativas para proteger tus datos:</p>
+    <div class="legal-section" id="ubicacion">
+      <h2>4. Ubicación y biometría</h2>
+      <h3>4.1 Ubicación</h3>
       <ul>
-        <li>Contraseñas cifradas con bcrypt</li>
-        <li>Comunicaciones cifradas mediante HTTPS/TLS</li>
-        <li>Acceso restringido a datos según rol de usuario</li>
-        <li>Tokens de autenticación JWT con expiración</li>
+        <li>La aplicación obtiene la ubicación del teléfono únicamente en primer plano y solo en tres momentos: al registrar entrada, al registrar salida y al responder la verificación «¿Estás ahí?».</li>
+        <li>En la entrada y la salida guardamos las coordenadas junto con el registro, para comprobar que la persona estaba dentro del radio de su oficina.</li>
+        <li>En la verificación «¿Estás ahí?» no guardamos las coordenadas: solo calculamos la distancia a la oficina y guardamos esa distancia y el resultado.</li>
+        <li>No hay rastreo continuo ni en segundo plano.</li>
+        <li><strong>Teletrabajo:</strong> para colaboradores en modalidad de teletrabajo, Llegué no solicita ni guarda su ubicación, en atención al artículo 330-I de la Ley Federal del Trabajo, que exige que la supervisión del teletrabajo sea proporcional y respete la intimidad de la persona trabajadora.</li>
+        <li>Si el GPS falla, la persona puede hacer un registro manual con motivo, que queda pendiente hasta que un administrador de su empresa lo apruebe.</li>
       </ul>
+      <h3>4.2 Biometría</h3>
+      <p>Cuando la aplicación pide confirmar el registro con huella o rostro, la verificación la hace el sistema operativo del teléfono. Llegué no recibe, no guarda ni tiene acceso a la huella, al rostro ni a ninguna plantilla biométrica; solo recibe si la verificación fue exitosa.</p>
     </div>
 
-    <div class="legal-section">
-      <h2>8. Tus derechos (ARCO)</h2>
-      <p>Conforme a la LFPDPPP, tienes derecho a:</p>
+    <div class="legal-section" id="finalidades">
+      <h2>5. Finalidades del tratamiento</h2>
+      <h3>5.1 Finalidades necesarias para el servicio</h3>
+      <ol>
+        <li>Crear y administrar cuentas y autenticar a los usuarios.</li>
+        <li>Registrar la entrada y la salida, y verificar que se realicen dentro del radio de la oficina cuando la modalidad es presencial.</li>
+        <li>Calcular horas trabajadas, retardos, horas extra y cierres automáticos de jornada conforme a la configuración del empleador.</li>
+        <li>Generar reportes de asistencia y permitir su exportación al empleador.</li>
+        <li>Enviar notificaciones relacionadas con la jornada (recordatorios, verificaciones y aprobaciones).</li>
+        <li>Cobrar el plan contratado, aplicar cupones, emitir comprobantes fiscales y pagar comisiones a promotores.</li>
+        <li>Atender solicitudes de soporte, de derechos ARCO y de eliminación de datos.</li>
+        <li>Mantener la seguridad de la Plataforma, prevenir fraudes y cumplir obligaciones legales o requerimientos de autoridad.</li>
+      </ol>
+      <h3>5.2 Finalidades secundarias</h3>
+      <p>Estas finalidades no son necesarias para el servicio y solo aplican a los datos de los que Llegué es responsable:</p>
+      <ol>
+        <li>Enviar a administradores y usuarios Particulares información sobre funciones nuevas, encuestas de satisfacción y promociones de Llegué.</li>
+        <li>Elaborar estadísticas de uso de la Plataforma con información agregada o disociada.</li>
+      </ol>
+      <p>Si no desea que sus datos se usen para estas finalidades, escriba a <strong>privacidad@llegueok.com</strong> con el asunto «Finalidades secundarias», en cualquier momento. Su negativa no afecta el servicio que contrató.</p>
+      <p>Llegué no vende datos personales, no los usa para elaborar perfiles de las personas trabajadoras ni evalúa su productividad.</p>
+    </div>
+
+    <div class="legal-section" id="publicidad">
+      <h2>6. Publicidad en el plan Particular</h2>
+      <p>El plan Particular es gratuito y muestra anuncios a través de Google AdMob. Llegué no comparte con Google ni con los anunciantes su nombre, su correo ni su ubicación. Google puede recopilar el identificador de publicidad de su dispositivo y datos técnicos para mostrar y medir anuncios, conforme a su propia política de privacidad. Puede restablecer ese identificador o limitar la publicidad personalizada desde la configuración de su teléfono. Las cuentas de empresas cliente y sus colaboradores no ven publicidad.</p>
+    </div>
+
+    <div class="legal-section" id="remisiones">
+      <h2>7. Proveedores y transferencias</h2>
+      <h3>7.1 Proveedores que tratan datos por cuenta de Llegué (remisiones)</h3>
+      <p>Para operar la Plataforma nos apoyamos en los siguientes proveedores, que tratan los datos solo para prestarnos su servicio y bajo obligaciones de confidencialidad y seguridad. Algunos tienen servidores fuera de México, principalmente en Estados Unidos.</p>
+      <div class="table-scroll">
+        <table class="legal-table">
+          <thead><tr><th>Proveedor</th><th>Servicio</th></tr></thead>
+          <tbody>
+            <tr><td>Railway</td><td>Servidores y base de datos de la Plataforma</td></tr>
+            <tr><td>Cloudinary</td><td>Almacenamiento de fotos de perfil</td></tr>
+            <tr><td>Google Firebase Cloud Messaging</td><td>Envío de notificaciones al teléfono</td></tr>
+            <tr><td>Cloudflare</td><td>Alojamiento del sitio web, protección de la red y reenvío de correo</td></tr>
+            <tr><td>OpenStreetMap (Nominatim)</td><td>Búsqueda de direcciones de oficinas al configurarlas; solo recibe la dirección buscada</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <h3>7.2 Transferencias</h3>
       <ul>
-        <li><strong>Acceso:</strong> conocer qué datos tenemos sobre ti</li>
-        <li><strong>Rectificación:</strong> corregir datos inexactos o incompletos</li>
-        <li><strong>Cancelación:</strong> solicitar la eliminación de tus datos</li>
-        <li><strong>Oposición:</strong> oponerte al tratamiento de tus datos</li>
+        <li><strong>Mercado Pago:</strong> procesa los pagos como tercero independiente, conforme a su propio aviso de privacidad.</li>
+        <li><strong>Google AdMob:</strong> en el plan Particular, en los términos de la sección 6.</li>
+        <li><strong>Autoridades:</strong> cuando exista un requerimiento fundado y motivado de autoridad competente, o cuando sea necesario para reconocer, ejercer o defender un derecho en un proceso judicial.</li>
       </ul>
-      <p>Para ejercer cualquiera de estos derechos, envía un correo a <strong>privacidad@llegueok.com</strong> con el asunto "Derechos ARCO" y te responderemos en un plazo máximo de 20 días hábiles.</p>
+      <p>Estas transferencias no requieren su consentimiento por estar previstas en la Ley o ser necesarias para cumplir el contrato. Los datos de los colaboradores se ponen a disposición únicamente de la empresa empleadora y de las personas que ella designe como administradores; esto no constituye una transferencia, porque la empresa es la responsable de esos datos.</p>
+    </div>
+
+    <div class="legal-section" id="conservacion">
+      <h2>8. Conservación de los datos</h2>
+      <ul>
+        <li><strong>Cuentas activas:</strong> conservamos los datos mientras la cuenta o la suscripción esté vigente.</li>
+        <li><strong>Al terminar el servicio:</strong> la empresa cliente cuenta con 90 días naturales para renovar o solicitar la exportación de sus registros. Después, eliminaremos o disociaremos los datos en un plazo de 30 días, salvo que una ley nos obligue a conservarlos o exista un procedimiento legal en curso. Las copias de respaldo se sobrescriben en su ciclo ordinario.</li>
+        <li><strong>Colaboradores dados de baja:</strong> cuando un colaborador ya tiene registros, su cuenta se desactiva y sus registros se conservan para el empleador, quien está obligado a conservar los controles de asistencia conforme al artículo 804 de la Ley Federal del Trabajo.</li>
+        <li><strong>Datos de pago y fiscales:</strong> el plazo que establezcan las leyes fiscales.</li>
+      </ul>
+    </div>
+
+    <div class="legal-section" id="seguridad">
+      <h2>9. Seguridad y vulneraciones</h2>
+      <p>Aplicamos medidas administrativas, técnicas y físicas para proteger los datos, entre ellas:</p>
+      <ul>
+        <li>Contraseñas guardadas con cifrado irreversible (bcrypt).</li>
+        <li>Comunicaciones cifradas mediante HTTPS/TLS.</li>
+        <li>Acceso por roles: cada administrador ve solo los datos de su empresa y un colaborador ve solo los suyos.</li>
+        <li>Sesiones con tokens que caducan.</li>
+      </ul>
+      <p>Si ocurre una vulneración de seguridad que afecte de forma significativa sus derechos, se lo informaremos sin demora, junto con su naturaleza, los datos comprometidos, las medidas que tomamos y lo que usted puede hacer para protegerse. Si se trata de datos de colaboradores, lo informaremos a la empresa empleadora para que ella, como responsable, avise a las personas afectadas.</p>
+    </div>
+
+    <div class="legal-section" id="arco">
+      <h2>10. Derechos ARCO</h2>
+      <p>Usted tiene derecho a <strong>acceder</strong> a sus datos, a <strong>rectificarlos</strong> si son inexactos o incompletos, a <strong>cancelarlos</strong> cuando considere que no se requieren para alguna de las finalidades señaladas, y a <strong>oponerse</strong> a su tratamiento para fines específicos.</p>
+      <h3>Cómo presentar su solicitud</h3>
+      <p>Envíe un correo a <strong>privacidad@llegueok.com</strong> con el asunto «Derechos ARCO», que incluya:</p>
+      <ol>
+        <li>Su nombre completo y un correo para recibir la respuesta.</li>
+        <li>Una copia de su identificación oficial o, si actúa en representación, del documento que acredite la representación.</li>
+        <li>La descripción clara de los datos y del derecho que desea ejercer; en una rectificación, la corrección que solicita y, de ser posible, el documento que la respalde.</li>
+        <li>Si es colaborador, el nombre de su empresa empleadora.</li>
+      </ol>
+      <h3>Plazos</h3>
+      <p>Le comunicaremos nuestra respuesta en un máximo de 20 días hábiles desde que recibamos la solicitud completa y, si procede, la haremos efectiva dentro de los 15 días hábiles siguientes. Estos plazos pueden ampliarse una sola vez por un periodo igual cuando las circunstancias lo justifiquen, previo aviso. El trámite es gratuito; solo podrían cobrarse los gastos de envío o de reproducción en un formato distinto al electrónico.</p>
+      <h3>Si es colaborador</h3>
+      <p>Como sus registros pertenecen a su empleador, turnaremos su solicitud a la empresa en un máximo de 5 días hábiles y le avisaremos que lo hicimos. Llegué no puede cancelar ni modificar registros de asistencia por decisión propia, porque el empleador está obligado por ley a conservarlos; la corrección de un registro la realiza un administrador de su empresa.</p>
+      <p>Puede solicitar la eliminación de sus datos también mediante el <a href="eliminar-datos.html" style="color: var(--primary);">formulario de eliminación</a>.</p>
+    </div>
+
+    <div class="legal-section" id="revocacion">
+      <h2>11. Revocación del consentimiento y limitación del uso</h2>
+      <p>Puede revocar en cualquier momento el consentimiento que nos haya otorgado, por el mismo medio y con los mismos requisitos de la sección anterior. La revocación no tiene efectos retroactivos y puede implicar que no podamos seguir prestándole el servicio.</p>
+      <p>Para limitar el uso de sus datos puede: (i) negar o retirar el permiso de ubicación o de notificaciones en su teléfono, aunque sin ubicación no podrá registrar entradas automáticas; (ii) pedirnos no recibir comunicaciones de Llegué; y (iii) limitar la publicidad personalizada en la configuración de su dispositivo.</p>
+    </div>
+
+    <div class="legal-section" id="cookies">
+      <h2>12. Cookies y tecnologías similares</h2>
+      <p>La aplicación móvil no usa cookies. El portal de administración guarda la sesión iniciada en el almacenamiento local de su navegador; si lo borra, deberá iniciar sesión de nuevo. Cloudflare puede usar cookies técnicas indispensables para la seguridad del sitio. El sitio carga tipografías de Google Fonts, por lo que Google recibe la dirección IP de su navegador. No usamos cookies de analítica, rastreo ni publicidad en el sitio web.</p>
+    </div>
+
+    <div class="legal-section" id="menores">
+      <h2>13. Menores de edad</h2>
+      <p>Las cuentas de administrador y del plan Particular son exclusivas para personas mayores de 18 años. Si una empresa da de alta a una persona trabajadora de entre 15 y 17 años, la empresa es responsable de contar con las autorizaciones que exige la ley.</p>
+    </div>
+
+    <div class="legal-section" id="autoridad">
+      <h2>14. Autoridad competente</h2>
+      <p>Si considera que su derecho a la protección de datos personales ha sido vulnerado, puede acudir a la Secretaría Anticorrupción y Buen Gobierno, autoridad encargada de aplicar la Ley.</p>
+    </div>
+
+    <div class="legal-section" id="cambios">
+      <h2>15. Cambios a este aviso</h2>
+      <p>Cualquier cambio a este aviso se publicará en esta página, con su fecha y número de versión. Si el cambio es relevante, como una nueva finalidad o un nuevo tipo de dato, se lo informaremos además dentro de la aplicación o por correo electrónico antes de que entre en vigor.</p>
     </div>
 
     <div class="legal-section">
-      <h2>9. Cookies</h2>
-      <p>La App móvil no utiliza cookies. El sitio web puede usar cookies técnicas necesarias para su funcionamiento básico. No usamos cookies de rastreo ni publicidad.</p>
-    </div>
-
-    <div class="legal-section">
-      <h2>10. Cambios a esta política</h2>
-      <p>Podemos actualizar esta política ocasionalmente. Te notificaremos cambios significativos a través de la App. La fecha de "última actualización" en la parte superior indica cuándo fue revisada por última vez.</p>
-    </div>
-
-    <div class="legal-section">
-      <h2>11. Contacto</h2>
-      <p>Para cualquier duda sobre esta política o el tratamiento de tus datos personales:</p>
-      <p>📧 <strong>privacidad@llegueok.com</strong></p>
+      <h2>Contacto</h2>
+      <p>Departamento de datos personales: <strong>privacidad@llegueok.com</strong></p>
+      <p>Domicilio: <span class="placeholder">[DOMICILIO COMPLETO]</span></p>
     </div>
   </div>
 
