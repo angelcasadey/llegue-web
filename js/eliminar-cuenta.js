@@ -95,6 +95,89 @@
   var loginBtn = byId('login-btn');
   var loginMessage = byId('login-message');
 
+  function enterSession(data) {
+    session.accessToken = data.accessToken;
+    session.refreshToken = data.refreshToken;
+    session.user = data.user;
+    byId('login-password').value = '';
+    showOptions();
+  }
+
+  // ─── Paso 1b: elegir cuenta (mismo correo en varias empresas) ───
+  // Solo aparece después de comprobar la contraseña; el token de selección dura 5 min.
+  var selectStep = byId('select-step');
+  var selectForm = byId('select-form');
+  var selectOptions = byId('select-options');
+  var selectBtn = byId('select-btn');
+  var selectMessage = byId('select-message');
+  var selectionToken = null;
+
+  function showAccountSelector(token, accounts) {
+    selectionToken = token;
+    selectOptions.textContent = '';
+    accounts.forEach(function (account, index) {
+      var label = document.createElement('label');
+      label.className = 'checkbox-field';
+      var radio = document.createElement('input');
+      radio.type = 'radio';
+      radio.name = 'selected-account';
+      radio.value = account.userId;
+      if (index === 0) radio.checked = true;
+      label.appendChild(radio);
+      // textContent: el nombre de la empresa nunca se interpreta como HTML.
+      label.appendChild(document.createTextNode(' ' + account.companyName + ' — ' + account.roleLabel));
+      selectOptions.appendChild(label);
+    });
+    hideMessage(selectMessage);
+    byId('login-step').hidden = true;
+    selectStep.hidden = false;
+  }
+
+  function backToLogin(errorText) {
+    selectionToken = null;
+    selectOptions.textContent = '';
+    selectStep.hidden = true;
+    byId('login-step').hidden = false;
+    if (errorText) showMessage(loginMessage, 'error', errorText);
+  }
+
+  byId('select-cancel-btn').addEventListener('click', function () {
+    backToLogin(null);
+  });
+
+  selectForm.addEventListener('submit', function (event) {
+    event.preventDefault();
+    hideMessage(selectMessage);
+    var chosen = selectForm.querySelector('input[name="selected-account"]:checked');
+    if (!chosen || !selectionToken) return;
+
+    selectBtn.disabled = true;
+    selectBtn.textContent = 'Entrando...';
+
+    fetch(API_BASE + '/auth/select-account', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ selectionToken: selectionToken, userId: chosen.value })
+    })
+      .then(parseJson)
+      .then(function (result) {
+        if (!result.ok || !result.data.user) {
+          backToLogin(result.data.error || 'No se pudo iniciar sesión.');
+          return;
+        }
+        selectStep.hidden = true;
+        selectionToken = null;
+        enterSession(result.data);
+      })
+      .catch(function () {
+        showMessage(selectMessage, 'error', NETWORK_ERROR);
+      })
+      .finally(function () {
+        selectBtn.disabled = false;
+        selectBtn.textContent = 'Entrar';
+      });
+  });
+
   loginForm.addEventListener('submit', function (event) {
     event.preventDefault();
     hideMessage(loginMessage);
@@ -116,15 +199,16 @@
     })
       .then(parseJson)
       .then(function (result) {
+        if (result.ok && result.data.selectionRequired) {
+          byId('login-password').value = '';
+          showAccountSelector(result.data.selectionToken, result.data.accounts || []);
+          return;
+        }
         if (!result.ok || !result.data.user) {
           showMessage(loginMessage, 'error', result.data.error || 'No se pudo iniciar sesión.');
           return;
         }
-        session.accessToken = result.data.accessToken;
-        session.refreshToken = result.data.refreshToken;
-        session.user = result.data.user;
-        byId('login-password').value = '';
-        showOptions();
+        enterSession(result.data);
       })
       .catch(function () {
         showMessage(loginMessage, 'error', NETWORK_ERROR);

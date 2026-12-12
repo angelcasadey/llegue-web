@@ -104,6 +104,17 @@
       </form>
     </section>
 
+    <!-- Paso 1b: elegir cuenta cuando el mismo correo está en varias empresas -->
+    <section class="legal-section" id="select-step" aria-labelledby="select-title" hidden>
+      <form id="select-form" class="request-form">
+        <h2 id="select-title">¿A qué cuenta quieres entrar?</h2>
+        <div id="select-options"></div>
+        <div id="select-message" class="form-message" role="alert" hidden></div>
+        <button type="submit" class="btn btn--primary btn--lg btn--block" id="select-btn">Entrar</button>
+        <button type="button" class="btn btn--outline btn--block" id="select-cancel-btn">Cancelar</button>
+      </form>
+    </section>
+
     <!-- Paso 2: opciones según el tipo de cuenta -->
     <section class="legal-section" id="options-step" aria-labelledby="options-title" hidden>
       <h2 id="options-title" tabindex="-1">2. Elige qué quieres eliminar</h2>
